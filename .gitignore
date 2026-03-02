@@ -1,0 +1,42 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Local config
+local.properties
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+captures/
+.navigation/
+.externalNativeBuild
+.cxx/
+
+# Keystore
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# Logs / profiling
+*.log
+*.hprof
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
